@@ -1,24 +1,4 @@
 Package: haiwire
-Version: 0.1.0~preview.40-1
-Architecture: amd64
-Maintainer: DreadedZombie <joenilan+dev@gmail.com>
-Installed-Size: 162524
-Depends: libc6 (>= 2.39), libgcc-s1 (>= 12), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libwayland-egl1, curl, libsecret-tools
-Recommends: git, mesa-vulkan-drivers, gnome-keyring
-Section: devel
-Priority: optional
-Homepage: https://apps.zombie.digital/haiwire
-Description: Native terminal-first coding workspace
- Haiwire is a native GPU-rendered terminal and AI coding workspace with a
- persistent interactive terminal. This copy is managed by your package
- manager and never updates itself. Proprietary; free to download and use.
-Filename: pool/main/h/haiwire/haiwire_0.1.0~preview.40-1_amd64.deb
-Size: 38345360
-MD5sum: 29fe4d95ef57e6ab242c7374d42bbb8c
-SHA1: ae2873f46b56ca29c3da12386b4849ce8ae3ea52
-SHA256: b9be6c699610c402fe3df1a3f0d303fedce97accdecdb2e9fc07142e6f577172
-
-Package: haiwire
 Version: 0.1.0~preview.42-1
 Architecture: amd64
 Maintainer: DreadedZombie <joenilan+dev@gmail.com>
@@ -57,6 +37,26 @@ Size: 51389772
 MD5sum: adde8253a7ca4d0a3232f899210328a7
 SHA1: b0a2477b2b30aeb5880df6f5ef55970c285c6331
 SHA256: 15eed1c4abfa5c9f8f8f392f49ad4de26c4afb8ab5c011743d4f72a210d4fde6
+
+Package: haiwire
+Version: 0.1.0~preview.44-1
+Architecture: amd64
+Maintainer: DreadedZombie <joenilan+dev@gmail.com>
+Installed-Size: 209992
+Depends: libasound2t64 (>= 1.1.0), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libwayland-egl1, curl, libsecret-tools
+Recommends: git, mesa-vulkan-drivers, gnome-keyring
+Section: devel
+Priority: optional
+Homepage: https://apps.zombie.digital/haiwire
+Description: Native terminal-first coding workspace
+ Haiwire is a native GPU-rendered terminal and AI coding workspace with a
+ persistent interactive terminal. This copy is managed by your package
+ manager and never updates itself. Proprietary; free to download and use.
+Filename: pool/main/h/haiwire/haiwire_0.1.0~preview.44-1_amd64.deb
+Size: 52943284
+MD5sum: 9f18e9c7ea4cf03b604315a7128d788f
+SHA1: 17e485ab40d9e4a6d374f847a33badf69bb98bda
+SHA256: 7374afe38df7a822704cee9a3fbb8d7246cc6702a8821d1690790ca468e83fde
 
 Package: jawjack
 Version: 0.1.0~preview.38-1

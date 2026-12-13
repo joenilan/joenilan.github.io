@@ -5,10 +5,10 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Sun, 13 Dec 2026 19:09:09 UTC
+Date: Sun, 13 Dec 2026 19:10:06 UTC
 MD5Sum:
- 5be7480cad93e0f8e373a98d426aa2c8 11290 main/binary-amd64/Packages
- a4a33c194b5288a3b2282c3151754dc3 2522 main/binary-amd64/Packages.gz
+ 1a1cb64f55611c5f2310b48515dd8ba3 11290 main/binary-amd64/Packages
+ f9e8dcc978fa869610fed519c5512c2e 2529 main/binary-amd64/Packages.gz
 SHA256:
- aaa2be677071a4d0abe2fc2c50a3fb143c4fd85dce70c89629e7174b393a2d56 11290 main/binary-amd64/Packages
- 3b75fb60d2794af3006b1dc0f13a231c5a09b18df26cb8578a07d98a46ff8ef7 2522 main/binary-amd64/Packages.gz
+ 68b42b952f6b6a1e817e752a8c44f0570fb3beb31844c4e0354ee917e7fa7f19 11290 main/binary-amd64/Packages
+ 5bdbbc71b59b8059678cd55ea5040c9703e8d39221cb6a1e97084610c6c6593c 2529 main/binary-amd64/Packages.gz

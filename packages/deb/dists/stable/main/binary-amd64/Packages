@@ -59,26 +59,6 @@ SHA1: 73033e3b981b0af649a6eeba2478d89d40e53013
 SHA256: aeb52d0d1df35200303384d959b1d93e81f49b05dc4a249300501c98d0dc7c23
 
 Package: jawjack
-Version: 0.1.0~preview.38-1
-Architecture: amd64
-Maintainer: DreadedZombie <joenilan+dev@gmail.com>
-Installed-Size: 74772
-Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libxkbcommon-x11-0, libxcb1
-Recommends: gnome-keyring, xdg-utils, mesa-vulkan-drivers
-Suggests: streamlink
-Section: net
-Priority: optional
-Homepage: https://apps.zombie.digital/jawjack
-Description: Native Twitch and YouTube chat client
- Jawjack is a native Twitch and YouTube chat client. Sign-ins are kept in
- the desktop Secret Service. Updates come from your package manager.
-Filename: pool/main/j/jawjack/jawjack_0.1.0~preview.38-1_amd64.deb
-Size: 25381828
-MD5sum: 3c760784c767b3d609c016be4ec53060
-SHA1: ca2925ade2340d3563eb0b8c914967fb0c2df289
-SHA256: f50c55112ef468e42118aacc6330e96c571f7f09cfb1d9f3808d1b9aa95b055c
-
-Package: jawjack
 Version: 0.1.0~preview.39-1
 Architecture: amd64
 Maintainer: DreadedZombie <joenilan+dev@gmail.com>
@@ -117,6 +97,26 @@ Size: 25411908
 MD5sum: d39183b6cbda62c6a0ec403b045ff56a
 SHA1: 40db23114b104824c39d5fa8988448b7b1216fdc
 SHA256: 3fa835a0356195371d6d0428d2e7f22051d65bafe2a3b40b4f93221a243b883a
+
+Package: jawjack
+Version: 0.1.0~preview.41-1
+Architecture: amd64
+Maintainer: DreadedZombie <joenilan+dev@gmail.com>
+Installed-Size: 74936
+Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libxkbcommon-x11-0, libxcb1
+Recommends: gnome-keyring, xdg-utils, mesa-vulkan-drivers
+Suggests: streamlink
+Section: net
+Priority: optional
+Homepage: https://apps.zombie.digital/jawjack
+Description: Native Twitch and YouTube chat client
+ Jawjack is a native Twitch and YouTube chat client. Sign-ins are kept in
+ the desktop Secret Service. Updates come from your package manager.
+Filename: pool/main/j/jawjack/jawjack_0.1.0~preview.41-1_amd64.deb
+Size: 25452080
+MD5sum: 08768e9228d97188f1310e967eb38667
+SHA1: d0340ed2ef7db5a192ff9def674993120d249057
+SHA256: 7115d7137ca33c22fc87cae0868a6a1046db18cce6e26ddffbd4331e91a91d40
 
 Package: linx
 Version: 0.1.10-1

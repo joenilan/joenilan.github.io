@@ -8,17 +8,17 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Sun, 13 Dec 2026 19:10:06 UTC
+Date: Mon, 14 Dec 2026 20:26:16 UTC
 MD5Sum:
- 1a1cb64f55611c5f2310b48515dd8ba3 11290 main/binary-amd64/Packages
- f9e8dcc978fa869610fed519c5512c2e 2529 main/binary-amd64/Packages.gz
+ 58874a40bd0bd3c3f3bfba22b6878884 11290 main/binary-amd64/Packages
+ 1adbe8db58c1748c83e6fea5f00e89ea 2527 main/binary-amd64/Packages.gz
 SHA256:
- 68b42b952f6b6a1e817e752a8c44f0570fb3beb31844c4e0354ee917e7fa7f19 11290 main/binary-amd64/Packages
- 5bdbbc71b59b8059678cd55ea5040c9703e8d39221cb6a1e97084610c6c6593c 2529 main/binary-amd64/Packages.gz
+ 3c4b3ad3122d243173b179727989f2cca31fbe7ae51af20898439458d9be8bc2 11290 main/binary-amd64/Packages
+ 013768e8c2ae6822af419dafdf1b1163e119cb0749a255cdbbf29f0d7a492538 2527 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCax7tjgAKCRDhS4eAdiHS
-XQohAQD5hsI/uZAu7/wSzcRq/KVk4R8bwgRaiB1xcOnoGoeCOgEAzvpd5LGXcprN
-Vej5V23lmYeVGV/aXJl88Rz72XVjcgA=
-=lPUi
+iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayBQ6AAKCRDhS4eAdiHS
+XREhAQDfmeTJl890TZYTgQBYzyZd86iRTFFbtRmrEV725rwdgwEAmvISyFlTOcCm
+AllE5muCGazsdMRp4dn9wegaLuz1LQM=
+=bEo6
 -----END PGP SIGNATURE-----

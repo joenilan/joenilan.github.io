@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Fri, 18 Dec 2026 20:17:46 UTC
+Date: Fri, 18 Dec 2026 20:21:13 UTC
 MD5Sum:
  70ffaa96c9cdfa6ceb11428eb7f9dbf1 11290 main/binary-amd64/Packages
  b5285b35bc83e28ccdcfd1d628ad8295 2533 main/binary-amd64/Packages.gz
@@ -17,8 +17,8 @@ SHA256:
  9f31d80f27f46029ea9536a47d1a62d8d455e97f6394b11f4619858914e1c1e8 2533 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayWU6gAKCRDhS4eAdiHS
-XbfMAP9lfEoGRbFD753v+sZnN2LM7HOkPv2Qi1/DMsVGZ4lWZgEAmU1RfCRcl1c1
-ltYqKAZ5qbKJo8iWfMkVkI7/0gwzrQc=
-=Tt3l
+iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayWVuQAKCRDhS4eAdiHS
+XaJRAP930A0QDDIh9S7lWkkGTmkn0rryStEcyR3QSd2j1siNNAD/Z25L8+GHpXIl
+wv7jDJLsXEn/36P5VtrH9/jv3fVU5Q0=
+=fUSq
 -----END PGP SIGNATURE-----

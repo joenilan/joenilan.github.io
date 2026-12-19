@@ -8,17 +8,17 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Fri, 18 Dec 2026 20:21:13 UTC
+Date: Sat, 19 Dec 2026 04:46:52 UTC
 MD5Sum:
- 70ffaa96c9cdfa6ceb11428eb7f9dbf1 11290 main/binary-amd64/Packages
- b5285b35bc83e28ccdcfd1d628ad8295 2533 main/binary-amd64/Packages.gz
+ 1a75822ecd19fc0d5613daea2302a7ff 11289 main/binary-amd64/Packages
+ 7e1bc5a8418bb371b76423854eeab08e 2540 main/binary-amd64/Packages.gz
 SHA256:
- 43614abf52a0f434a1816cdec60c38a07cdb239a9ed38cc6d90ea2783a9ff519 11290 main/binary-amd64/Packages
- 9f31d80f27f46029ea9536a47d1a62d8d455e97f6394b11f4619858914e1c1e8 2533 main/binary-amd64/Packages.gz
+ 78808575476ef0ac5294c5c8649668eab7d160022c4bb56b4271d74de8e718fd 11289 main/binary-amd64/Packages
+ 71b3c81fb4ec632996f688e64e44e2d81356730e2f35047888e599357a0510d3 2540 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayWVuQAKCRDhS4eAdiHS
-XaJRAP930A0QDDIh9S7lWkkGTmkn0rryStEcyR3QSd2j1siNNAD/Z25L8+GHpXIl
-wv7jDJLsXEn/36P5VtrH9/jv3fVU5Q0=
-=fUSq
+iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayYMPAAKCRDhS4eAdiHS
+XcGqAQD5ZLlWn6aT22R+yyquiiXd7T5/vt8ZuAHRUAENoAXgjgD+I141gBp53cAk
+/y7lKfFOKW3XETkswQ8w/XqrYndrzgo=
+=5Y13
 -----END PGP SIGNATURE-----

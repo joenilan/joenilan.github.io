@@ -8,17 +8,17 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Tue, 22 Dec 2026 01:40:07 UTC
+Date: Wed, 23 Dec 2026 13:59:28 UTC
 MD5Sum:
- 0ea3911fa9db0369e0ae88893f4d2462 11288 main/binary-amd64/Packages
- c549cb023d48f05bb21f4c3c6df843cd 2530 main/binary-amd64/Packages.gz
+ 09f04500eb65e006dc5f177effcfddd2 11288 main/binary-amd64/Packages
+ 37c45710da1b82e2c3930600d19b7ada 2533 main/binary-amd64/Packages.gz
 SHA256:
- 342d8da337351325b259ed1c4dc512e9c16b78800f4521e3338817fd7dcb4a13 11288 main/binary-amd64/Packages
- 997f14bdce14e7c7b1cd0b595a63ab81c30d1da4f20dfbfa53a52f9c720fa733 2530 main/binary-amd64/Packages.gz
+ 6326cd1d39b757138b11f7c3ace74edc3463a20a558b1063dfeb1033c44a273e 11288 main/binary-amd64/Packages
+ 9c81fa6c11e2a1e5406f6cd8215e08928f33138bb0f5c9c366a8fe2fe82b793d 2533 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCaynU9wAKCRDhS4eAdiHS
-XUHHAPwNJeqbKmcvsAJfbqbuvOiZdg0GB5DTEluLJbJ8Ly8XDwD/TJZCIacSp9wx
-0XwEmRJvhgBNffjfVgETki1tfYoJOAQ=
-=EoWL
+iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCayvTwAAKCRDhS4eAdiHS
+Xc3lAP9cfQ96yb3tpotyojazz1SEsHJSDoJ5vpr1igGmP/jhVQEA1QlxyQKG6cr8
+aTTT3bQ8fix8c11SMxz0OuLwyMq9Swo=
+=0B2K
 -----END PGP SIGNATURE-----

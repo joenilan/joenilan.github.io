@@ -182,24 +182,6 @@ SHA1: c1e80f0cffdae11a6d8764dbf7a8a37c2669b822
 SHA256: 783fa39186eba01b02703d685823418f94c07dec500ec786c990d5e07a951c66
 
 Package: linx-preview
-Version: 0.2.0~beta.1-1
-Architecture: amd64
-Maintainer: DreadedZombie <joenilan+dev@gmail.com>
-Section: sound
-Priority: optional
-Homepage: https://github.com/joenilan/beacn-link-linux
-Depends: libc6 (>= 2.39), libgcc-s1, libpipewire-0.3-0t64, libusb-1.0-0 (>= 2:1.0.27~rc1), libx11-6, libxcb1, libxcb-randr0, libxkbcommon-x11-0, libxkbcommon0, libvulkan1, libwayland-client0, libwayland-egl1, libharfbuzz0b, libfontconfig1, libfreetype6, pipewire (>= 1.0), wireplumber
-Recommends: mesa-vulkan-drivers
-Description: LinX Blood desktop preview for BEACN Studio
- Opt-in Linux mixer and Sound Map. This unofficial preview shares LinX
- settings and audio. Quit the running tray owner before switching versions.
-Filename: pool/main/l/linx-preview/linx-preview_0.2.0~beta.1-1_amd64.deb
-Size: 19513272
-MD5sum: 3b01d7b128d24e9c995acdf4fe62445d
-SHA1: 4330dbfa679b15093bfa0e566b5035ca917d6840
-SHA256: e7fe162d285a5da7d81e1a3e117dcc84908393a4d5c2bd521e781c7004c84546
-
-Package: linx-preview
 Version: 0.2.0~beta.2-1
 Architecture: amd64
 Maintainer: DreadedZombie <joenilan+dev@gmail.com>

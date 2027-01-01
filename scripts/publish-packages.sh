@@ -18,8 +18,8 @@
 # Usage: scripts/publish-packages.sh [--no-push] [package.rpm|.deb|.pkg.tar.zst ...]
 #   With no packages, only regenerates and re-signs the metadata.
 #   After pushing, the apps.zombie.digital mirror is refreshed with
-#   scripts/mirror-packages.py using MIRROR_ENV_FILE (default
-#   ~/git/zombie-digital/.env.raspi); set MIRROR_ENV_FILE= to skip it.
+#   scripts/mirror-packages.py over the MIRROR_SSH_HOST entry in ~/.ssh/config
+#   (default rpi); set MIRROR_SSH_HOST= to skip it.
 #
 # Each app's own publish step calls this script (LinX: packaging/
 # publish-repo.sh; Jawjack and Haiwire: scripts/Publish-Linux.py --publish).
@@ -272,8 +272,9 @@ fi
 [ "$PUSH" = 1 ] || exit 0
 git push -q origin HEAD
 echo "publish-packages: pushed; $BASE_URL/"
-MIRROR_ENV_FILE=${MIRROR_ENV_FILE-$HOME/git/zombie-digital/.env.raspi}
-if [ -n "$MIRROR_ENV_FILE" ]; then
-  python3 "$ROOT/scripts/mirror-packages.py" --env-file "$MIRROR_ENV_FILE"
+MIRROR_SSH_HOST=${MIRROR_SSH_HOST-rpi}
+# An empty MIRROR_ENV_FILE is the older way to skip it.
+if [ -n "$MIRROR_SSH_HOST" ] && [ -n "${MIRROR_ENV_FILE-unset}" ]; then
+  python3 "$ROOT/scripts/mirror-packages.py" --ssh-host "$MIRROR_SSH_HOST"
   echo "publish-packages: mirrored; $MIRROR_URL/"
 fi

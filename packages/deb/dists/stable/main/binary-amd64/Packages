@@ -1,24 +1,4 @@
 Package: haiwire
-Version: 0.1.0~preview.49-1
-Architecture: amd64
-Maintainer: DreadedZombie <joenilan+dev@gmail.com>
-Installed-Size: 177060
-Depends: libasound2t64 (>= 1.1.0), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libwayland-egl1, curl, libsecret-tools
-Recommends: git, mesa-vulkan-drivers, gnome-keyring
-Section: devel
-Priority: optional
-Homepage: https://apps.zombie.digital/haiwire
-Description: Native terminal-first coding workspace
- Haiwire is a native GPU-rendered terminal and AI coding workspace with a
- persistent interactive terminal. This copy is managed by your package
- manager and never updates itself. Proprietary; free to download and use.
-Filename: pool/main/h/haiwire/haiwire_0.1.0~preview.49-1_amd64.deb
-Size: 44376568
-MD5sum: 5060f2e32639b9a33048447c8bc2e9f6
-SHA1: 99ce70fed683775972033a1a748f6398dfda0be0
-SHA256: 548e1f07f252f48af1c37a8edbecaf5615cfb85c2bbb32b62418d44031d14010
-
-Package: haiwire
 Version: 0.1.0~preview.50-1
 Architecture: amd64
 Maintainer: DreadedZombie <joenilan+dev@gmail.com>
@@ -57,6 +37,26 @@ Size: 44588556
 MD5sum: ff788b0ad8fbf04d34dc24ac5bfa6b13
 SHA1: de23c8928b9048808da4732b5ca2cac695f3a61c
 SHA256: 38888d3316f907bdbfc07e51f82dce2f92d0a56e526306e43c090dc2e1829775
+
+Package: haiwire
+Version: 0.1.0~preview.52-1
+Architecture: amd64
+Maintainer: DreadedZombie <joenilan+dev@gmail.com>
+Installed-Size: 177952
+Depends: libasound2t64 (>= 1.1.0), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libvulkan1, libwayland-client0, libwayland-egl1, curl, libsecret-tools
+Recommends: git, mesa-vulkan-drivers, gnome-keyring
+Section: devel
+Priority: optional
+Homepage: https://apps.zombie.digital/haiwire
+Description: Native terminal-first coding workspace
+ Haiwire is a native GPU-rendered terminal and AI coding workspace with a
+ persistent interactive terminal. This copy is managed by your package
+ manager and never updates itself. Proprietary; free to download and use.
+Filename: pool/main/h/haiwire/haiwire_0.1.0~preview.52-1_amd64.deb
+Size: 44607888
+MD5sum: d076ffdf23bdeac354914eba1fef12f2
+SHA1: b3fab108cd6078e2986e5f6d1f1787e4a0100e3a
+SHA256: 9a26accc5e74609b3a0dcec968958350bff8e52c4d9986b52a04e21fe84e9e03
 
 Package: jawjack
 Version: 0.1.0~preview.44-1

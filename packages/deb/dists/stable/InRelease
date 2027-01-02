@@ -8,17 +8,17 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Apps by joenilan (DreadedZombie)
-Date: Fri, 01 Jan 2027 14:59:33 UTC
+Date: Sat, 02 Jan 2027 11:12:42 UTC
 MD5Sum:
- f631dba419b81ffdad60ed1ba59ae267 13237 main/binary-amd64/Packages
- 5c1c58a43d57229b0e4f1b9b4f4c60bb 2965 main/binary-amd64/Packages.gz
+ 9dc65d8e71d9ed219669474f48ed75b2 13237 main/binary-amd64/Packages
+ f9b9e9cb8d8abca7bfa7bc3a0bca597b 2960 main/binary-amd64/Packages.gz
 SHA256:
- c84f3a4a0b8223a60e9e452a47c40bf03cf258cda3af92590d99428b1196302a 13237 main/binary-amd64/Packages
- ce5845b585e46d84ca1824514a1c5cb2aae45640f7015d61ae696e2d70fdcd77 2965 main/binary-amd64/Packages.gz
+ 8a992722c1af1b1684a8e15adc43093b435374789ec02014d3afd064b2e1852f 13237 main/binary-amd64/Packages
+ a558429f6ee8d608335f17da162969ba136d423f9dbe06893e8b2ba78083ab10 2960 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCaze/VQAKCRDhS4eAdiHS
-XVFfAQDxBdQE17nEa7jgSz/eM0aCpj7/VZBtE40mu6DgywgagwD/RGmY7EV69MtC
-LwY7J8l5+dTncvbnEdlk+3Bfs8NijQk=
-=I9fa
+iHUEARYKAB0WIQTnLW7pxBcBLs4oASThS4eAdiHSXQUCazjbqgAKCRDhS4eAdiHS
+Xe5UAQDClabBF0sHL83P2SnPAAi3Vqo7vWiNfz8NebcCIlk4hgD/TK3ClsFa1RSi
+gNjU6SxWB8nVUey7EjlMHDtaR0gpXwg=
+=JE/E
 -----END PGP SIGNATURE-----
